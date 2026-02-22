@@ -408,7 +408,7 @@ ImageLabel.Size = UDim2.new(0, 40, 0, 40)
 ImageLabel.BackgroundTransparency = 1
 ImageLabel.BorderSizePixel = 0
 ImageLabel.ImageColor3 = Color3.fromRGB(255, 255, 255)
-ImageLabel.Image = "rbxassetid://79932823311771" -- Asset ID bạn yêu cầu
+ImageLabel.Image = "rbxassetid://124194333243835" -- Asset ID bạn yêu cầu
 
 -- Biến và cài đặt
 local isToggled = false
